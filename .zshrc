@@ -200,6 +200,9 @@ jhd() {
 export PATH="$PATH:$HOME/bin"
 export PATH=$PATH:$(brew --prefix rustup)/bin
 
+# Homebrew Ruby gem binaries
+export PATH="/opt/homebrew/lib/ruby/gems/4.0.0/bin:$PATH"
+
 # Added by LM Studio CLI (lms)
 export PATH="$PATH:/Users/sirius1/.lmstudio/bin"
 # End of LM Studio CLI section
@@ -225,3 +228,8 @@ export LESS=' -R '
 # Must be last
 # brew install zsh-syntax-highlighting
 source $(brew --prefix)/share/zsh-syntax-highlighting/zsh-syntax-highlighting.zsh
+export PATH="$HOME/.dotnet/tools:$PATH"
+
+test -e "${HOME}/.iterm2_shell_integration.zsh" && source "${HOME}/.iterm2_shell_integration.zsh"
+
+alias config='/usr/bin/git --git-dir=/Users/sirius1/.cfg/ --work-tree=/Users/sirius1'
